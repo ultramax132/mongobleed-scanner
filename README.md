@@ -87,8 +87,6 @@ python3 mongobleed.py --host_start 91.84.104.10 --host_end 91.84.104.217 --port 
 ```
 [*] mongobleed - CVE-2025-14847 MongoDB Memory Leak
 [*] Original Author: Joe Desimone - x.com/dez_
-[*] mongobleed - CVE-2025-14847 MongoDB Memory Leak
-[*] Original Author: Joe Desimone - x.com/dez_
 [*] Modified by: SirBugs (Fares Walid) - Added multithreading & enhanced features
 [*] Modified by: ultramax - Added IP range scanning
 [*] Target: 192.168.1.100:27017
